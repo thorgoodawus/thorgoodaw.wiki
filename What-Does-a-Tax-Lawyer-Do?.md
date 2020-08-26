@@ -1,0 +1,13 @@
+A tax attorney is that lawyer who is quite specialized in-laws that are related to tax. That means he or she is very much familiar with state, federal, and local codes and can dictate you through the nuances of tax law during a settlement negotiation, IRS audit, or any other tax resolution proceedings or any [New York Penalty Abatement ](https://thorgoodlaw.com/penalty-abatements/) .
+
+A tax attorney represents you in dealings with the IRS, as well as in a court of law. Apart from this when you are working with a tax attorney you should have the benefit of attorney/client privilege; the thing which you discuss with your tax attorney is confidential. If you think that your tax problems will generate some legal issues or you require any legal advice, at that time tax attorney will be your best bet.
+
+Attorneys who are working especially on tax-related matters might serve in government bodies, corporations, nonprofit organizations, or law firms. Whatever the context for their work, still, these professionals help in handling the client’s issues which are related to tax law. In general, they provide services that may include:
+
+Tax attorneys are considered specialists in state, federal, and municipal rules and policies which results in affecting tax liability and the process of taxation as it is directly related to estate transfers, income from all sources, material and intellectual property acquisitions, and business transactions of all kinds. 
+
+Most tax attorneys are engaged in a consultative capacity, [Substantial Tax Understatement Penalty Abatement](https://thorgoodlaw.com/) although numerous are involved in litigation, which represents clients if in case any dispute arises that cannot be resolved outside of the courtroom. Most tax attorneys work for law firms that provide tax services and are hired on retainer to represent clients, which might include corporate entities and business, other non-governmental and non-profits organizations, as well as individuals.
+
+Tax attorneys are always considered for their expert understanding related to the intricacies which are related to tax law and are generally called upon so that they can help clients to better understand the laws that are related to taxation and what is required so that they fulfill the requirements. 
+
+Sometimes they are also retained to handle personal wealth issues that are related to the tax obligation that is associated with the transfer of inheritance or an estate. There are several times where they act as advisors for their customers who are interested in setting up or amending trusts and wills, and also oversee the distribution of financial and material assets among beneficiaries. 
